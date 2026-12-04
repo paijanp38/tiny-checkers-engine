@@ -14,3 +14,7 @@ losing scores toward 0 as the 40-ply no-capture count grows.
 
 `main.py` is the whole entry: no imports beyond the standard library,
 no other files read. Run it with `MAKEFUN_ENV_URL` set and Python 3.13.
+
+[![make.fun](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/paijanp38/tiny-checkers-engine/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/paijanp38/tiny-checkers-engine/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
